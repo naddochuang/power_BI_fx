@@ -1,0 +1,11 @@
+Seizure_Weight_Gram =
+CALCULATE(
+    SUM('rawramp_append_2019-2025'[Kuantiti]),
+    FILTER(
+        'rawramp_append_2019-2025',
+        'rawramp_append_2019-2025'[No KS] =
+            'rawkes_append_2019-2025(REVISED-PBI)'[No KS]
+        &&
+        'rawramp_append_2019-2025'[UNIT] = "GRAM"
+    )
+)
